@@ -1,6 +1,10 @@
 ---
 title: "Synthesis-constrained molecular design with direct optimization of reaction conditions"
 collection: publications
+area: synthesis
+headline: "Designing for reaction conditions"
+summary: "We guide a model toward molecules whose predicted synthesis routes fit a chemist’s choice of reagents and temperature range."
+figure_alt: "The model scores proposed molecules against the requested reaction conditions and uses that feedback to generate new candidates."
 category: workshops
 header:
   teaser: direct_condition.png

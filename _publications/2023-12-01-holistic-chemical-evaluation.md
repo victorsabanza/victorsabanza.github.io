@@ -1,6 +1,10 @@
 ---
 title: "Holistic chemical evaluation reveals pitfalls in reaction prediction models"
 collection: publications
+area: evaluation
+headline: "What accuracy misses"
+summary: "Two models can predict the right product equally often yet differ in how well they capture where a reaction happens or which stereoisomer forms."
+figure_alt: "CHORISO compares prediction accuracy with regioselectivity, stereochemistry and robustness."
 category: workshops
 header:
   teaser: choriso.png

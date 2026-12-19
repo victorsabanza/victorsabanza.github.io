@@ -1,13 +1,13 @@
 ---
-title: "Data Science and Modeling for Green Chemistry Award"
+title: "Our work wins the GCIPR Green Chemistry Award"
+summary: "Our open-source research on synthesis-constrained molecular design was recognized with the Data Science and Modeling for Green Chemistry Award."
 collection: news
 date: 2026-04-08
 permalink: /news/green-chemistry-prize/
 excerpt: ""
 image: green_chem_prize.jpeg
+image_alt: "GCIPR Data Science and Modeling for Green Chemistry Award"
 ---
-
-<img src="/images/green_chem_prize.jpeg" alt="GCIPR Data Science and Modeling for Green Chemistry Award" style="max-width: 500px; width: 100%; border-radius: 4px; margin-bottom: 15px;">
 
 I’m thrilled to announce that, together with my colleague [Jeff Guo](https://guojeff.github.io/), we received the GCIPR Data Science and Modeling for Green Chemistry Award! 🏆
 

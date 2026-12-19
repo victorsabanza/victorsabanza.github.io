@@ -1,0 +1,16 @@
+<section class="areas" aria-labelledby="areas-title">
+  <header>
+    <h2 id="areas-title">Research areas</h2>
+    <a href="{{ '/research/' | relative_url }}">All papers <span>→</span></a>
+  </header>
+  <div class="area-grid">
+    {% for area in site.data.research %}
+    <a class="area {{ area.id }}" href="{{ '/research/' | relative_url }}#{{ area.id }}">
+      {% include profile/art.html %}
+      <small>0{{ forloop.index }}</small>
+      <h3>{{ area.name }}</h3>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>

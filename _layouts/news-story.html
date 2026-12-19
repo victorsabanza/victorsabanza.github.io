@@ -1,0 +1,16 @@
+---
+layout: profile
+---
+<article class="news-story">
+  <a class="read" href="{{ '/news/' | relative_url }}">← All news</a>
+  <header>
+    <time class="kicker" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%-d %B %Y' }}</time>
+    <h1>{{ page.title | escape }}</h1>
+  </header>
+  <div class="story-body">
+    {% if page.image %}
+    <img class="story-photo" src="{{ page.image | prepend: '/images/' | relative_url }}" alt="{{ page.image_alt | escape }}">
+    {% endif %}
+    {{ content }}
+  </div>
+</article>

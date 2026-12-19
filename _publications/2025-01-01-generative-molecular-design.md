@@ -1,6 +1,10 @@
 ---
 title: "Generative molecular design with steerable and granular synthesizability control"
 collection: publications
+area: synthesis
+headline: "Steering molecular design with Saturn-RXN"
+summary: "With Saturn-RXN, chemists can specify which building blocks to use, which reactions to avoid and how many synthesis steps to allow."
+figure_alt: "Four ways of steering a generative model through constraints on the synthesis route."
 category: manuscripts
 header:
   teaser: saturnrxn.png

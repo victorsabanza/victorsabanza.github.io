@@ -1,40 +1,48 @@
 ---
-layout: archive
+layout: profile
 title: "CV"
 permalink: /cv/
-author_profile: true
+section: cv
 redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+<div class="compact-cv">
+  <header class="page-intro"><h1>Curriculum vitae</h1><button class="outline print" type="button" onclick="window.print()">Print / Save PDF</button></header>
+  <nav class="cv-jump" aria-label="CV sections"><a href="#experience">Experience</a><a href="#education">Education</a><a href="#recognition">Recognition</a></nav>
 
-Education
-======
-* **PhD in Chemistry and Chemical Engineering**, EPFL, Lausanne, Switzerland, 2022 – 2026 (expected)
-  * Advisors: prof. Philippe Schwaller (Laboratory of Artificial Chemical Intelligence) and prof. Jeremy Luterbacher (Laboratory of Sustainable and Catalytic Processes)
-* **MSc in Complex Systems Chemistry**, University of Strasbourg, Strasbourg, France, 2020 – 2022
-  * Selected in an international competitive process to join the CSC MSc program
-* **BSc in Chemistry**, University of La Rioja, Logroño, Spain, 2016 – 2020
-  * 9.33 / 10 GPA · Graduated with honors
+  <section aria-labelledby="experience">
+    <h2 id="experience">Experience</h2>
+    <article class="cv-row">
+      <p class="cv-date">Nov 2026 — Present</p>
+      <div><h3>Founding Scientist <span>· <a href="{{ site.author.employer_url }}">{{ site.author.employer }}</a></span></h3><p>Building the future of complex molecule synthesis.</p></div>
+    </article>
+    <article class="cv-row">
+      <p class="cv-date">Oct 2022 — Oct 2026</p>
+      <div><h3>Graduate Researcher <span>· EPFL</span></h3><p class="cv-place">Lausanne, Switzerland</p><p>Chemical reaction prediction and synthesis-constrained molecular design. Teaching assistant and contributor to the AI for Chemistry course.</p></div>
+    </article>
+    <article class="cv-row">
+      <p class="cv-date">Feb — Aug 2024</p>
+      <div><h3>Machine Learning Intern <span>· Atinary Technologies</span></h3><p class="cv-place">Epalinges, Switzerland</p><p>Multi-fidelity Bayesian optimization for faster molecular and materials discovery.</p></div>
+    </article>
+    <article class="cv-row">
+      <p class="cv-date">Sep 2021 — Jan 2022</p>
+      <div><h3>Student Intern <span>· University of Glasgow</span></h3><p class="cv-place">Glasgow, UK</p><p>Cheminformatics and experimental chemistry in Lee Cronin’s Digital Chemistry lab.</p></div>
+    </article>
+  </section>
 
-Work experience
-======
-* **Graduate Researcher** — EPFL, Lausanne, Switzerland (October 2022 – Present)
-  * Worked on chemical reaction prediction models and synthesizability-constrained generative models
-  * Teaching assistant and contributor in the AI for Chemistry course
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <article class="cv-row"><p class="cv-date">Oct 2022 — Oct 2026</p><div><h3>PhD, Chemistry &amp; Chemical Engineering</h3><p>EPFL · Lausanne, Switzerland</p><p class="cv-detail">Advised by Philippe Schwaller and Jeremy Luterbacher.</p></div></article>
+    <article class="cv-row"><p class="cv-date">2020 — 2022</p><div><h3>MSc, Complex Systems Chemistry</h3><p>University of Strasbourg · France</p></div></article>
+    <article class="cv-row"><p class="cv-date">2016 — 2020</p><div><h3>BSc, Chemistry</h3><p>University of La Rioja · Spain</p><p class="cv-detail">Graduated with honors · GPA 9.33 / 10.</p></div></article>
+  </section>
 
-* **ML Intern** — Atinary Technologies Inc., Epalinges, Switzerland (February 2024 – August 2024)
-  * 7-month internship in the machine learning research team
-  * Focused on multi-fidelity Bayesian Optimization techniques for the acceleration of molecular and materials discovery
-
-* **Student Intern** — University of Glasgow, Glasgow, UK (September 2021 – January 2022)
-  * 5-month internship at the Digital Chemistry lab led by prof. Lee Cronin
-  * Worked at the intersection of cheminformatics and experimental chemistry
-
-Prizes and Awards
-======
-* **IUPAC Periodic Table of Younger Chemists Award** — Meitnerium (June 2019)
-  * Issued by the International Union of Pure and Applied Chemistry (IUPAC) and co-sponsored by the International Younger Chemists Network (IYCN). Honours 118 outstanding younger chemists from around the world who embody the mission and core values of IUPAC.
-* **Extraordinary Prize** — BSc Chemistry (March 2021)
-  * Prize to the best student in Chemistry after finishing the BSc
+  <section aria-labelledby="recognition">
+    <h2 id="recognition">Selected recognition</h2>
+    <article class="cv-row cv-award"><p class="cv-date">2026</p><div><h3><a href="{{ '/news/gce-2026-award/' | relative_url }}">GCIPR Data Science and Modeling for Green Chemistry Award ↗</a></h3><p>Shared with Jeff Guo.</p></div></article>
+    <article class="cv-row cv-award"><p class="cv-date">2021</p><div><h3>Extraordinary Prize, BSc Chemistry</h3><p>Awarded to the top graduating chemistry student.</p></div></article>
+    <article class="cv-row cv-award"><p class="cv-date">2019</p><div><h3>IUPAC Periodic Table of Younger Chemists</h3><p>Selected to represent Meitnerium.</p></div></article>
+  </section>
+  <p class="cv-contact"><a href="{{ '/research/' | relative_url }}">Explore my research ↗</a><a href="mailto:{{ site.author.email }}">Get in touch ↗</a></p>
+</div>

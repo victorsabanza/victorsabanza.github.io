@@ -1,36 +1,46 @@
 ---
-layout: archive
-title: "Publications"
-permalink: /publications/
-author_profile: true
+layout: profile
+title: Research
+section: research
+permalink: /research/
+redirect_from:
+  - /publications/
+description: Molecular design, accelerated active learning and chemical model evaluation.
 ---
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
+<header class="page-intro">
+  <h1>Research</h1>
+  <a class="outline" href="{{ site.author.googlescholar }}">Google Scholar ↗</a>
+</header>
+<nav class="jump" aria-label="Research areas">
+  {% for area in site.data.research %}<a href="#{{ area.id }}">{{ area.short }}</a>{% endfor %}
+</nav>
+{% for area in site.data.research %}
+<section class="topic {{ area.id }}" id="{{ area.id }}">
+  <header>
+    {% include profile/art.html %}
+    <div><h2>{{ area.name }}</h2><p>{{ area.question }}</p></div>
+  </header>
+  {% assign papers = site.publications | where: 'area', area.id | sort: 'date' %}
+  <div class="papers">
+    {% for paper in papers %}
+    <article>
+      <a class="figure" href="{{ paper.header.teaser | prepend: '/images/' | relative_url }}" aria-label="Enlarge figure for {{ paper.headline | escape }}">
+        <img src="{{ paper.header.teaser | prepend: '/images/' | relative_url }}" alt="{{ paper.figure_alt | escape }}">
+        <span aria-hidden="true">⤢</span>
+      </a>
+      <div class="paper-text">
+        {% assign year = paper.date | date: '%Y' %}
+        <small>{{ paper.venue }}{% unless paper.venue contains year %} · {{ year }}{% endunless %}</small>
+        <h3><a href="{{ paper.doi }}" title="{{ paper.title | escape }}">{{ paper.headline }}</a></h3>
+        <p>{{ paper.summary }}</p>
+        <a class="read" href="{{ paper.doi }}" aria-label="Read paper, {{ paper.title | escape }}">Read paper ↗</a>
+      </div>
+    </article>
     {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+  </div>
+</section>
+{% endfor %}
+<dialog id="zoom" aria-label="Research figure">
+  <button class="close" aria-label="Close figure">×</button>
+  <img alt="">
+</dialog>

@@ -1,0 +1,12 @@
+- id: synthesis
+  name: Synthesis-constrained generative models
+  short: Molecular design
+  question: Can we design molecules around the reactions we can run?
+- id: learning
+  name: Accelerated active learning
+  short: Active learning
+  question: Which experiment should we run next?
+- id: evaluation
+  name: Chemical model evaluation
+  short: Model evaluation
+  question: What does a good prediction mean to a chemist?

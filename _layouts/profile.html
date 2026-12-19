@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-design="folio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="icon" href="{{ '/assets/profile.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}">
+  {% if jekyll.environment == 'development' %}
+  <script>
+    const design = new URLSearchParams(location.search).get('design');
+    if (['folio', 'signal', 'studio'].includes(design)) document.documentElement.dataset.design = design;
+  </script>
+  {% endif %}
+  <script defer src="{{ '/assets/js/profile.js' | relative_url }}"></script>
+</head>
+<body class="{{ page.section }}">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar wrap">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <svg aria-hidden="true" viewBox="0 0 40 40">
+        <path d="M6 9 17 32 32 6M17 32l17-6" fill="none" stroke="currentColor" stroke-width="3"/>
+        <g fill="currentColor"><circle cx="6" cy="9" r="5"/><circle cx="17" cy="32" r="7"/><circle cx="32" cy="6" r="5.5"/><circle cx="34" cy="26" r="3.5"/></g>
+      </svg>
+      {{ site.author.name }}
+    </a>
+    <nav aria-label="Main">
+      {% for link in site.data.navigation.main %}
+      <a href="{{ link.url | relative_url }}"{% if link.url == page.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+      {% endfor %}
+    </nav>
+    <a class="outline contact" data-email="{{ site.author.email }}" href="mailto:{{ site.author.email }}">Get in touch <span>↗</span></a>
+  </header>
+  <main id="main" class="wrap">{{ content }}</main>
+  <footer class="wrap">
+    <span>© {{ site.time | date: '%Y' }} {{ site.author.name }}</span>
+    <a href="{{ '/news/' | relative_url }}"{% if page.section == 'news' %} aria-current="page"{% endif %}>News</a>
+    <a href="mailto:{{ site.author.email }}">Email ↗</a>
+  </footer>
+  {% if jekyll.environment == 'development' %}
+  <nav class="designs" aria-label="Preview design">
+    <a href="?design=folio">Folio</a>
+    <a href="?design=signal">Signal</a>
+    <a href="?design=studio">Studio</a>
+    <button aria-label="Hide design switcher">×</button>
+  </nav>
+  {% endif %}
+</body>
+</html>

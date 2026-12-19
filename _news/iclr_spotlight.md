@@ -1,5 +1,6 @@
 ---
 title: "ICLR spotlight presentation"
+summary: "I presented our work on reaction-condition constraints in molecular generative models at the ICLR 2026 AI4Mat workshop."
 collection: news
 date: 2026-04-27
 permalink: /news/iclr-spotlight/

@@ -1,6 +1,10 @@
 ---
 title: "Best practices for Multi-fidelity Bayesian Optimization in materials and molecular research"
 collection: publications
+area: learning
+headline: "When is a cheaper experiment worth it?"
+summary: "We show when multi-fidelity Bayesian optimization can use cheap estimates to cut the number of costly experiments needed to discover molecules and materials."
+figure_alt: "The optimization loop selects a low- or high-fidelity experiment and updates the model."
 category: manuscripts
 header:
   teaser: mfbo.png

@@ -1,0 +1,39 @@
+<section class="intro">
+  <div class="portrait">
+    <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" width="1296" height="1342" alt="{{ site.author.name }}">
+  </div>
+  <div class="identity">
+    <div class="kicker">Chemistry <span>×</span> Machine learning</div>
+    <h1>
+      <span class="greeting">Hi, I’m <em>Víctor</em><span class="stop">.</span></span>
+      <span class="fullname">Víctor <span>Sabanza-Gil</span></span>
+    </h1>
+    <p class="role">Founding Scientist at <a href="{{ site.author.employer_url }}">{{ site.author.employer }}</a></p>
+    {% if site.author.location %}
+    <p class="location">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M20 10c0 5.3-8 12-8 12S4 15.3 4 10a8 8 0 1 1 16 0Z"/>
+        <circle cx="12" cy="10" r="2.8"/>
+      </svg>
+      {{ site.author.location }}
+    </p>
+    {% endif %}
+  </div>
+  <div class="bio">
+    <p>At {{ site.author.employer }}, we’re building the future of complex molecule synthesis. <span class="emoji" aria-hidden="true">⚗️ 🖥️ 🤖</span></p>
+    <p>For my PhD at EPFL, I trained models to design molecules we could make and choose which experiments to run next.</p>
+  </div>
+  <div class="actions">
+    <a class="action" href="{{ '/research/' | relative_url }}">Explore research <span>→</span></a>
+    {% include profile/social.html %}
+  </div>
+  <a class="watch" href="https://www.youtube.com/watch?v={{ page.video }}" data-video="{{ page.video }}">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="currentColor"/><path d="m11 8.8 8.5 5.2-8.5 5.2Z"/></svg>
+    Watch intro
+  </a>
+</section>
+<dialog id="video" aria-label="Video introduction">
+  <button class="close" aria-label="Close video">×</button>
+  <iframe title="Víctor Sabanza-Gil on his time at EPFL" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <a href="https://www.youtube.com/watch?v={{ page.video }}">Watch on YouTube ↗</a>
+</dialog>

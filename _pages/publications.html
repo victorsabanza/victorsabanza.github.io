@@ -24,16 +24,19 @@ description: Molecular design, accelerated active learning and chemical model ev
   <div class="papers">
     {% for paper in papers %}
     <article>
-      <a class="figure" href="{{ paper.header.teaser | prepend: '/images/' | relative_url }}" aria-label="Enlarge figure for {{ paper.headline | escape }}">
-        <img src="{{ paper.header.teaser | prepend: '/images/' | relative_url }}" alt="{{ paper.figure_alt | escape }}">
+      {% assign figure_path = paper.header.teaser | prepend: '/images/' %}
+      {% include profile/asset-url.html path=figure_path %}
+      <a class="figure" href="{{ asset_url }}" aria-label="Enlarge figure for {{ paper.headline | escape }}">
+        <img src="{{ asset_url }}" alt="{{ paper.figure_alt | escape }}">
         <span aria-hidden="true">⤢</span>
       </a>
       <div class="paper-text">
         {% assign year = paper.date | date: '%Y' %}
+        {% assign paper_url = paper.paperurl | default: paper.doi %}
         <small>{{ paper.venue }}{% unless paper.venue contains year %} · {{ year }}{% endunless %}</small>
-        <h3><a href="{{ paper.doi }}" title="{{ paper.title | escape }}">{{ paper.headline }}</a></h3>
+        <h3><a href="{{ paper_url }}" title="{{ paper.title | escape }}">{{ paper.headline }}</a></h3>
         <p>{{ paper.summary }}</p>
-        <a class="read" href="{{ paper.doi }}" aria-label="Read paper, {{ paper.title | escape }}">Read paper ↗</a>
+        <a class="read" href="{{ paper_url }}" aria-label="Read paper, {{ paper.title | escape }}">Read paper ↗</a>
       </div>
     </article>
     {% endfor %}

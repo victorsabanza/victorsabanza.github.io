@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% include seo.html %}
   <link rel="icon" href="{{ '/assets/profile.svg' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}">
+  {% include profile/asset-url.html path='/assets/css/profile.css' %}
+  <link rel="stylesheet" href="{{ asset_url }}">
   {% if jekyll.environment == 'development' %}
   <script>
     const design = new URLSearchParams(location.search).get('design');

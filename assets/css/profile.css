@@ -109,6 +109,11 @@ dialog a {display:inline-block;font-size:14px;margin-top:12px}
 .papers article:only-child {grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:26px}
 .figure {display:grid;place-items:center;position:relative;background:white;border:1px solid var(--line);border-radius:var(--radius);cursor:zoom-in;padding:24px}
 .figure img {display:block;width:100%;aspect-ratio:2.4;object-fit:contain}
+.synthesis .figure img {aspect-ratio:auto}
+@media (min-width:781px) {
+  /* Keep the paper headings aligned when paired diagrams have different heights. */
+  .synthesis .papers article {display:grid;grid-row:span 2;grid-template-rows:subgrid}
+}
 .figure span {position:absolute;top:6px;right:10px;color:#555;font:18px Arial}
 .paper-text {display:flex;flex-direction:column;align-items:flex-start;flex:1}
 .paper-text small {margin-bottom:9px;color:var(--color);letter-spacing:.04em}

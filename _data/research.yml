@@ -1,7 +1,7 @@
 - id: synthesis
   name: Synthesis-constrained generative models
   short: Molecular design
-  question: Can we design molecules around the reactions we can run?
+  question: Designing new molecules and how to make them at the same time
 - id: learning
   name: Accelerated active learning
   short: Active learning

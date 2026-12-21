@@ -9,4 +9,4 @@ excerpt: ""
 
 I had the pleasure to present a spotlight talk at ICLR 2026 on our work on imposing reaction condition constraints in molecular generative models at the AI4Mat workshop! 💻
 
-[Paper](https://openreview.net/pdf?id=KIab6hg0cT) 📄
+[Published article in Digital Discovery](https://doi.org/10.1039/D6DD00391E) · [Workshop paper](https://openreview.net/pdf?id=KIab6hg0cT)
